@@ -1,6 +1,7 @@
 Internal checklist for releasing BETA app.
 
-* [x] Use production firebase config _(see dropbox)_
+* [x] Use production firebase config _(see dropbox)_ and generate signed APK
+* [x] Go to https://console.firebase.google.com/ and use Test Lab with new release while other steps are being done
 * [x] Tag release
 * [x] Upload binary APK in the GitHub and tag repository as well with the updated version
 * [x] Finally, upload API with release notes to https://play.google.com/apps/publish/
